@@ -1,4 +1,4 @@
-Here are a list of test vectors for possible ports of the id-mask protocol to other languages.
+Here is a list of test vectors for possible ports of the id-mask protocol to other languages.
 These were made with version 0.5.0 of the library.
 
 ## 64-Bit ID Test Vectors
