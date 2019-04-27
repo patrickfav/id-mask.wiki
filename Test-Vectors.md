@@ -188,3 +188,82 @@ These were made with version 0.5.0 of the library.
 |6133b08f-f0f4-4f72-ba49-2adfd74aab88|4CqBt-MZB3_kLLsR0_ovuIvhbwHKtOIMr97-PxuJQX2Bm5JSLvdk98Y|
 |13f40cb7-bb52-4531-94ea-68250cf18c97|5fVtImKgS6850ENTNHpR4oTkGdaLfvvR5k99aQU4XRPCkL4jZWRFJPs|
 |6fb986a4-5787-4193-8753-78a5e24d24c4|HiXGNNhYzKA22_83mX3_cksfyxluDGngiKdLQuixy-_FRTvFH9hrpoM|
+
+### Config 5
+
+**secret-key:** `62ce5d63824b697e17bbd3d778467af9` (_as byte array of this hex representation_)  
+**encoding:** base64-url     
+**randomisation:** false  
+**high-security:** true (16 instead of 8 byte HMAC)  
+
+| UUID | Masked ID |
+|----|----|
+|0fb38faf-c2f1-4ee9-97ac-11c327a4cc5f|-fjMUaTtB9HUeG_NkjjQkQLpe8Zi_029iE1Xzd-WdeTs|
+|7580ce3c-d04a-46ee-98d3-7a83b2e2816f|nJ1whAJFhGk5JZTlog4PDQT37DzPWwEZwWnx4UgcGDia|
+|5f7f3d41-f37e-4a89-a184-7c31f43dba72|v77lhQAJ94H6GaASSXJU3xh10LqnJHTrAIXxo9yopP9r|
+|c1fbec8b-63be-40d1-b4fb-1bdb5ba73ff9|p6YyyBUUb7KCDKr4X1io9BAXtUFLGRCpUy9xOQJGyp0P|
+|338c8646-0332-4a22-9116-0d5b3cc628bf|c3JPXtzBQCQiv1zl4OSQ3m2Up8kE5Uptr0GFgzC4Ice5|
+|2fd48591-9a44-472d-b208-358c0617fba9|EBEJ726fQfqF1dvtPtGPpsyQeIotMhKdk0l1qgf_eupL|
+|ecc670f0-5651-4c6c-9ace-d69d22972430|SUgSQ3lMZUObA9VJAloxstZPuPcgt5WmkP8IP9jLXlBS|
+|015c9484-4772-4c72-9c66-f507f6d3e685|AQDJ3V6rAY1aLeyniXpnX1L5rWrYPvpiW-eMm95x5UZJ|
+|860b6910-998d-45eb-a0dd-50eca9d25dca|8vNg_w9lO5QwaYylHH1W5M0HatZ59ab2FfBisUpqdKwL|
+|d75fb4af-9d7a-4370-b3d1-56cede2bfeaa|i4o8m94T6lx9vSoIHQx3Z6CYt7JzzeL41N9tymI-SLQx|
+|5608cd3e-bdda-4cff-8323-83e68d9c4855|yMny0tqK_Exa-7YuO3UlhXaEiLVeRxg1ZSAx4k8gBQ0w|
+|6a2a9177-f534-410c-b867-093bf58f9f7e|R0b8LxVKI6ibdhUp4FblbSlUcvxvMQPGqgTea-prN6wV|
+|26695aaa-ff80-419e-9135-8acc0202d8d0|DA04svRZCEPzHkUKt6wGFVtke1uF9rZVxFCqWUjTmxtm|
+|dfbbbc7c-0b7d-4dea-8e8c-7e4206f97a28|iotFTA8I-DEzu1YiiGUcTw-MZswNC3CIlq8eKcLR-jYt|
+|87bd8ae2-3aea-4644-811e-d5718cbebadf|Y2JfOcejD-SBHV_wL7BsWa7BBKZQrrpZLUHUAZQcpOuF|
+|87618fb6-68e8-4194-b7ad-e1f0023c24be|29rzXDblGa4XUk1wXApAJyUk2SrZNmDvuCppFtryhR4_|
+
+### Config 6
+
+**secret-key:** `cc850e72a98c55ac6f0f845ac3a15c46` (_as byte array of this hex representation_)  
+**encoding:** base64-url     
+**randomisation:** true  
+**high-security:** true (16 instead of 8 byte HMAC and randomization entropy)  
+
+| UUID | Masked ID |
+|----|----|
+|29aeb3c8-eb0e-47bf-9c22-cccbbe3f591f|mSBmzRntXqoHMJiGb4QsyTOYdxyBUjF97O6-9-IbEzrTcEXs7_EAjTgV3uJPo4cPfQ|
+|0e4e012d-cec6-47f2-8364-c063c6de8634|MJIZAN2ZjI9dsFM_U0MFXT4xfs9Fk9BBC-r_ymDhsk2EqcY1vrSi7rra1WrKuhb3Ng|
+|96fbc735-29e4-49e4-8078-f1c9963aad66|eNZMg1HYALdFM6hpr77n7aZ5n6UU_nelpUf7aYUwXB6u52kep6_cx5JTD8KTUA_QRA|
+|7d65916f-f0e0-4ef9-8e32-d122200aa45f|lZtXq-6n4netmYIiR3MbD-GUcxzjlgLvxYIcqlKMU95ZqqZhbzAndRRSm7b6dgHGNg|
+
+
+## BigInteger Test Vectors
+
+### Config 1
+
+**secret-key:** `3d6c822e98047306cbee02b7b6a9a0e9` (_as byte array of this hex representation_)  
+**encoding:** base64-url     
+**randomisation:** false  
+
+| BigInteger | Masked ID |
+|----|----|
+|105553770177495|CQgYqqHF6TY73llTvTvaYJ98a-NwpyE-dg|
+|1906419158208488013786|AQCRCRXGoCY-AYT_DID0ssFKAUS_EiHN4Q|
+|172268414386|ExJNDXHsoXh5O6dxsn_e5oaTChjmvhn-eQ|
+|-1438038716|c3JMr160EH9C9vtPQOgephz2SGXf0sDAQw|
+|3210714877303297897|Ozpzl1-iPLVi1k5cpiymXDOObvDu51g5XA|
+|258|VVRHTyeLmgxtTo0fZlIxcFfHtGlJo5IyhQ|
+|-102156455271390838530260344|wcCoRohQUvIfOkWUn6ualYHU6Uwem-0vVg|
+|-1146857189|MDHsEbn2xoP1xLesOTR9ZI5KDilCwgs1yA|
+
+## Byte Array Test Vectors
+
+### Config 1
+
+**secret-key:** `2dabb10b91aa663b852f5b3a0f4fbf0d` (_as byte array of this hex representation_)  
+**encoding:** base64-url     
+**randomisation:** false  
+
+| 128-bit Number | Masked ID |
+|----|----|
+|1694bfba57009a05a9d9fa858c87bf35|amthd_b4azYqGWjqr91zfTkIhecGovdYgg|
+|7fda28ebc01e4fafb4a87e9b1d7a05e6|8PHLunfjabvhUAh8T5AfxoS5zicUTr-Ptw|
+|0ecf16594c6e85c2c368faf39d42d69f|jI2lIXW0iHuie_RDp2nqJ28Q57ApUH3Cfg|
+|e1dba934e24987069a1442bb6c85cfe5|1dQzW1PVCrTFOsghZ74ycQbkoGXsI0XfnA|
+|eda54c13baee8087c2477e34bfc3723f|XF0-blv46hsA9vbZwHuW1-WVc1gF_epT4g|
+|f1fcffe66fc023d0e1bd8916d15929a0|LSzt3NxQYM2jqeqWxXvtis0577NAXvJZSw|
+|a4321e5a577fbbe8b17a8e0808bc0af4|ExLorAYdmmKRL1j_juHxpmPbOyILpCwqLA|
+|8499d3621689570fd06edb74a47103e8|pqdUVesH-er4cIOzF3RyGWcAyXoVs0Tocg|
